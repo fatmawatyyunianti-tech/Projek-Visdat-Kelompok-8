@@ -84,11 +84,12 @@ Analisis upah tenaga usaha penjualan juga memberikan perspektif tambahan mengena
 
 **Kelompok 8 – Visualisasi Data**
 
-- [Nama Anggota 1]
-- [Nama Anggota 2]
-- [Nama Anggota 3]
-- [Nama Anggota 4]
-- [Nama Anggota 5]
+1.	Samuella Anggrahita Sulistiyani	(K1D025003)
+2.	Fatmawaty Dwi Yunianti	(K1D025013)
+3.	Galang Rizqi Utomo	(K1D025015)
+4.	Aurella Kristy Sitepu	(K1D025021)
+5.	Anugrah Suryaningrum	(K1D025088)
+
 
 ---
 
