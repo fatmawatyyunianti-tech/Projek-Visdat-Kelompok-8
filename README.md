@@ -4,29 +4,27 @@
 
 ### 1. Deskripsi Proyek
 
-Proyek ini merupakan tugas visualisasi data yang membahas kesenjangan upah tenaga usaha penjualan dan persebaran industri mikro dan kecil (IMK) antarprovinsi di Indonesia.
+Proyek ini membahas kesenjangan upah tenaga usaha penjualan dan persebaran industri mikro dan kecil (IMK) antarprovinsi di Indonesia.
 
-Analisis dilakukan dengan memanfaatkan data dari Badan Pusat Statistik (BPS) yang diolah menggunakan bahasa pemrograman R. Hasil pengolahan data disajikan dalam beberapa bentuk visualisasi agar pola, tren, perbandingan, dan persebaran data dapat dipahami dengan lebih mudah.
+Data yang digunakan bersumber dari Badan Pusat Statistik (BPS), kemudian diolah dan dianalisis menggunakan bahasa pemrograman R. Hasil analisis disajikan dalam bentuk visualisasi data untuk menggambarkan perkembangan industri mikro dan kecil, perbandingan rata-rata upah tenaga kerja, serta persebaran data antarprovinsi di Indonesia.
 
-Proyek ini berfokus pada keterkaitan perkembangan industri mikro dan kecil dengan kondisi upah tenaga kerja, serta relevansinya terhadap pencapaian **Sustainable Development Goal (SDG) 9: Industri, Inovasi, dan Infrastruktur**.
+Proyek ini dikaitkan dengan Sustainable Development Goal (SDG) 9, yaitu Industri, Inovasi, dan Infrastruktur.
 
 ### 2. Tujuan Proyek
 
-Tujuan dari proyek ini adalah:
-
 1. Menggambarkan perkembangan jumlah perusahaan industri mikro dan kecil di Indonesia.
 2. Menganalisis perbandingan rata-rata upah tenaga usaha penjualan.
-3. Mengidentifikasi perbedaan dan persebaran kondisi industri mikro dan kecil antarprovinsi melalui peta koroplet.
-4. Menyajikan informasi statistik dalam bentuk visualisasi yang informatif dan mudah dipahami.
-5. Menghubungkan hasil analisis dengan tujuan pembangunan berkelanjutan, khususnya SDG 9.
+3. Mengidentifikasi persebaran data industri mikro dan kecil antarprovinsi melalui peta koroplet.
+4. Menyajikan hasil pengolahan data dalam bentuk visualisasi yang informatif dan mudah dipahami.
+5. Mengaitkan hasil analisis dengan tujuan pembangunan berkelanjutan, khususnya SDG 9.
 
 ### 3. Visualisasi Data
 
-Visualisasi yang digunakan dalam proyek ini meliputi:
+Proyek ini menghasilkan beberapa bentuk visualisasi, yaitu:
 
-- **Line Plot:** Menampilkan perkembangan jumlah perusahaan industri mikro dan kecil dari waktu ke waktu.
-- **Bar Plot:** Menyajikan perbandingan rata-rata upah tenaga kerja berdasarkan jenis pekerjaan dan periode pengamatan.
-- **Peta Koroplet (Choropleth Map):** Menggambarkan persebaran data antarprovinsi di Indonesia berdasarkan indikator yang dianalisis.
+- **Line Plot:** Menggambarkan perkembangan jumlah perusahaan industri mikro dan kecil dari waktu ke waktu.
+- **Bar Plot:** Menampilkan perbandingan rata-rata upah tenaga kerja berdasarkan jenis pekerjaan dan periode pengamatan.
+- **Peta Koroplet (Choropleth Map):** Menunjukkan persebaran data antarprovinsi di Indonesia berdasarkan indikator yang dianalisis.
 
 ### 4. Struktur Repository
 
@@ -34,56 +32,56 @@ Visualisasi yang digunakan dalam proyek ini meliputi:
 Projek-Visdat-Kelompok-8/
 │
 ├── OUTPUT PROJEK/
-│   ├── Infografis (PDF)
-│   ├── Infografis (PNG)
-│   └── PPT Visualisasi Data (PDF)
+│   └── Hasil visualisasi dan output proyek
 │
 ├── Sintaks R/
 │   └── File sintaks pengolahan dan visualisasi data
 │
-├── LAPORAN
+├── Dataset_Upah_Tenaga_Usaha_Penjualan_per_Provinsi.xlsx
+│
+├── PROJECT_VISDAT_kelompok_8.pdf
 │
 └── README.md
 ```
 
 ### 5. Tools dan Teknologi
 
-Proyek ini menggunakan beberapa tools dan teknologi berikut:
+Beberapa tools dan teknologi yang digunakan dalam proyek ini:
 
-- **R:** Bahasa pemrograman untuk pengolahan dan analisis data.
+- **R:** Bahasa pemrograman untuk pengolahan, analisis, dan visualisasi data.
 - **RStudio:** Lingkungan pengembangan untuk menjalankan sintaks R.
-- **GitHub:** Media penyimpanan, dokumentasi, dan pengelolaan proyek.
-- **Paket R:** `tidyverse`, `readxl`, `ggplot2`, dan `scales`, serta paket tambahan yang digunakan dalam pembuatan peta.
+- **GitHub:** Platform penyimpanan dan dokumentasi proyek.
+- **Paket R:** `tidyverse`, `readxl`, `ggplot2`, `scales`, dan paket pendukung lainnya sesuai kebutuhan analisis.
 
 ### 6. Sumber Data
 
-Data yang digunakan dalam proyek ini bersumber dari **Badan Pusat Statistik (BPS)**, khususnya data terkait:
+Data dalam proyek ini bersumber dari Badan Pusat Statistik (BPS), yang mencakup data terkait:
 
 - Industri Mikro dan Kecil.
 - Tenaga Usaha Penjualan.
 - Rata-rata Upah Menurut Jenis Pekerjaan.
 
-Data digunakan sebagai dasar pengolahan, analisis, dan penyusunan visualisasi dalam proyek.
+Data tersebut digunakan sebagai dasar dalam proses pengolahan, analisis, dan penyusunan visualisasi.
 
 ### 7. Cara Menjalankan Proyek
 
-1. Unduh atau lakukan clone repository ini.
+1. Clone atau unduh repository ini.
 2. Buka folder proyek menggunakan RStudio.
-3. Pastikan file dataset yang dibutuhkan tersedia pada lokasi yang sesuai dengan sintaks R.
-4. Instal paket R yang diperlukan jika belum tersedia.
-5. Jalankan file sintaks R untuk melakukan pengolahan data dan menghasilkan visualisasi.
-6. Lihat hasil visualisasi dan dokumentasi pada folder `OUTPUT PROJEK/`.
+3. Pastikan dataset yang diperlukan tersedia.
+4. Instal paket R yang dibutuhkan apabila belum tersedia.
+5. Buka dan jalankan file sintaks R pada folder `Sintaks R/`.
+6. Hasil visualisasi dapat dilihat pada folder `OUTPUT PROJEK/`.
+7. Laporan lengkap proyek dapat dibaca melalui file `PROJECT_VISDAT_kelompok_8.pdf`.
 
 ### 8. Keterkaitan dengan SDG
 
-Proyek ini mendukung pembahasan **SDG 9: Industri, Inovasi, dan Infrastruktur**, terutama dalam memahami perkembangan industri mikro dan kecil serta persebarannya di Indonesia.
+Proyek ini berfokus pada **SDG 9: Industri, Inovasi, dan Infrastruktur**, khususnya dalam menggambarkan perkembangan dan persebaran industri mikro dan kecil di Indonesia.
 
-Analisis upah tenaga usaha penjualan juga memberikan perspektif tambahan mengenai kondisi tenaga kerja yang berkaitan dengan aktivitas industri dan perekonomian. Aspek pekerjaan layak dan pertumbuhan ekonomi memiliki keterkaitan lebih langsung dengan **SDG 8**.
+Selain itu, analisis upah tenaga usaha penjualan memberikan gambaran tambahan mengenai aspek ketenagakerjaan yang berkaitan dengan aktivitas ekonomi. Aspek pekerjaan layak dan pertumbuhan ekonomi juga memiliki keterkaitan dengan SDG 8.
 
 ### 9. Anggota Kelompok
 
 **Kelompok 8 – Visualisasi Data**
-
 1.	Samuella Anggrahita Sulistiyani	(K1D025003)
 2.	Fatmawaty Dwi Yunianti	(K1D025013)
 3.	Galang Rizqi Utomo	(K1D025015)
